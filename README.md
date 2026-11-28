@@ -6,6 +6,16 @@
 
 ---
 
+## Tampilan Aplikasi
+
+| Langit Malam | Langit Siang |
+| :---: | :---: |
+| <img src="docs/screenshots/home-night.png" width="280" alt="Home Screen dengan tema Langit Malam"> | <img src="docs/screenshots/home-day.png" width="280" alt="Home Screen dengan tema Langit Siang"> |
+
+*Home Screen: kartu saldo, budget bulanan, pencarian dan filter, serta riwayat transaksi. Tombol bulan/matahari di kanan atas mengganti tema.*
+
+---
+
 ## Fitur Utama (v1.0)
 
 - **Autentikasi & Isolasi Akun:** Registrasi dan login pengguna berbasis JWT (*JSON Web Token*) dengan *hashing password* (`bcrypt`), memastikan setiap akun hanya dapat mengakses data transaksi dan *budget* miliknya sendiri.
