@@ -51,7 +51,7 @@ class AuthLayout extends StatelessWidget {
                               color: p.onHeader, size: 30),
                         ),
                         const SizedBox(height: 12),
-                        Text('Dompet Saya',
+                        Text('Monetra',
                             style: TextStyle(
                                 color: p.onHeader,
                                 fontSize: 22,

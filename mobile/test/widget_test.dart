@@ -4,8 +4,8 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   testWidgets('smoke test renders a MaterialApp', (tester) async {
     await tester.pumpWidget(
-      const MaterialApp(home: Scaffold(body: Text('Expense Tracker'))),
+      const MaterialApp(home: Scaffold(body: Text('Monetra'))),
     );
-    expect(find.text('Expense Tracker'), findsOneWidget);
+    expect(find.text('Monetra'), findsOneWidget);
   });
 }

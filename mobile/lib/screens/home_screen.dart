@@ -156,7 +156,7 @@ class HomeScreen extends ConsumerWidget {
                                           color: p.onHeaderMuted,
                                           fontSize: 13)),
                                   const SizedBox(height: 2),
-                                  Text('Dompet Saya',
+                                  Text('Monetra',
                                       style: TextStyle(
                                           color: p.onHeader,
                                           fontSize: 20,

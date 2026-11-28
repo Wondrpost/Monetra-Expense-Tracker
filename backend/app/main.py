@@ -17,7 +17,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="Expense Tracker API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="Monetra API", version="1.0.0", lifespan=lifespan)
 
 # Open CORS for local development / demo (Flutter web runs on another port).
 app.add_middleware(

@@ -1,17 +1,26 @@
-# expense_tracker
+# Monetra Mobile
 
-A new Flutter project.
+Aplikasi Flutter untuk **Monetra Expense Tracker**.
 
-## Getting Started
+Panduan instalasi, cara menjalankan, dan daftar endpoint API ada di [README utama](../README.md).
 
-This project is a starting point for a Flutter application.
+## Struktur `lib/`
 
-A few resources to get you started if this is your first Flutter project:
+```text
+lib/
+├── models/      # Model data (transaksi, kategori, budget, sesi)
+├── providers/   # State Riverpod (auth, data transaksi, filter)
+├── screens/     # Login, Register, Home, Add Transaction, Statistics
+├── services/    # Klien API (Dio), interceptor JWT, penyimpanan sesi
+├── theme/       # Tema Dynamic Sky (siang & malam)
+└── widgets/     # Komponen UI yang dipakai ulang
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Menjalankan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run -d android   # Android Emulator
+flutter run -d chrome    # Web
+flutter test
+```
